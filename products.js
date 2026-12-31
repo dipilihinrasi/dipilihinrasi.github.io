@@ -20,6 +20,16 @@
 
 const PRODUCTS = [
   {
+    kategori: "kerja",
+    nama: "Jas hujan transparan Suksestech (Korea style)",
+    cocok: "mau outfit tetep keliatan walau lagi hujan",
+    harga: "Rp111.319 (Shopee, setelah voucher, cek ukuran)",
+    ig: "https://www.instagram.com/reel/DhmhTKsuK5M/",
+    foto: "images/jas-hujan.jpg",
+    shopee: "https://s.shopee.co.id/4VfYeNCVle",
+    tokopedia: "",
+  },
+  {
     kategori: "kamar",
     nama: "Vacuum bag pakaian",
     cocok: "lemari penuh sama jaket, selimut, dan baju yang jarang dipake",
