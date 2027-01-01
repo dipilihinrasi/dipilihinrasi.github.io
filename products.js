@@ -25,7 +25,7 @@ const PRODUCTS = [
     cocok: "sering pake baju hitam polos dan mau satu aksen warna",
     harga: "Mulai Rp152.300 (Shopee, dicek 2 Jan, beda tiap warna)",
     ig: "",
-    foto: "images/tas-renee.jpg",
+    foto: "images/tas-renee-tinggi.jpg",
     shopee: "https://s.shopee.co.id/4qIRWZEOxJ",
     tokopedia: "",
   },

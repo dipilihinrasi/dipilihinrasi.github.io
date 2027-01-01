@@ -74,6 +74,7 @@ fbq('track', 'PageView');
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
   .media iframe { display: block; width: 100%; height: 500px; border: 0; background: #fff; }
   .media .photo { aspect-ratio: 1 / 1; background: var(--accent-soft); display: grid; place-items: center; font-size: 48px; }
+  .media .photo:has(img) { display: block; aspect-ratio: auto; height: 500px; }
   .media .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .body { padding: 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
   .name { font-weight: 700; font-size: 15px; line-height: 1.35; }
@@ -134,7 +135,7 @@ fbq('track', 'PageView');
 
 <footer>Konten dan persona Rasi dibuat dengan AI · Halaman ini berisi link affiliate</footer>
 
-<script src="products.js?v=2027010201"></script>
+<script src="products.js?v=2027010202"></script>
 <script>
   const CATEGORIES = [
     { id: "semua",     label: "✨ Semua",            emoji: "✨", desc: "Semua barang yang udah lolos 3 saringan." },
