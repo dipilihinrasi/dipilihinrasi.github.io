@@ -21,6 +21,16 @@
 const PRODUCTS = [
   {
     kategori: "kerja",
+    nama: "Tas bahu MOSSDOOM Renee Bag",
+    cocok: "sering pake baju hitam polos dan mau satu aksen warna",
+    harga: "Mulai Rp152.300 (Shopee, dicek 2 Jan, beda tiap warna)",
+    ig: "",
+    foto: "images/tas-renee.jpg",
+    shopee: "https://s.shopee.co.id/4qIRWZEOxJ",
+    tokopedia: "",
+  },
+  {
+    kategori: "kerja",
     nama: "Jas hujan transparan Suksestech (Korea style)",
     cocok: "mau outfit tetep keliatan walau lagi hujan",
     harga: "Rp111.319 (Shopee, setelah voucher, cek ukuran)",
