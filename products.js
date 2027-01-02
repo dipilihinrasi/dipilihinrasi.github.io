@@ -21,6 +21,16 @@
 const PRODUCTS = [
   {
     kategori: "kerja",
+    nama: "Tas Slempang Melly",
+    cocok: "sering pake outfit krem atau hitam dan mau aksen warna camel",
+    harga: "Rp350.000",
+    ig: "",
+    foto: "images/tas-melly.jpg",
+    shopee: "https://s.shopee.co.id/5VY9YoWINq",
+    tokopedia: "",
+  },
+  {
+    kategori: "kerja",
     nama: "Tas bahu Jims Honey Deva Bag",
     cocok: "mau satu tas kecil yang bisa ditenteng, di bahu, atau diselempang",
     harga: "Rp209.000",
