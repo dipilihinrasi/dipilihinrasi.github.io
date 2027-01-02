@@ -21,6 +21,16 @@
 const PRODUCTS = [
   {
     kategori: "kerja",
+    nama: "Tas bahu Latmap Soft 001",
+    cocok: "suka outfit serba hitam dan mau tas yang talinya bisa diatur",
+    harga: "Rp156.999",
+    ig: "",
+    foto: "images/tas-latmap.jpg",
+    shopee: "https://s.shopee.co.id/6L7GcF0rxu",
+    tokopedia: "",
+  },
+  {
+    kategori: "kerja",
     nama: "Tas Slempang Melly",
     cocok: "sering pake outfit krem atau hitam dan mau aksen warna camel",
     harga: "Rp350.000",
