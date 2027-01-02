@@ -21,6 +21,16 @@
 const PRODUCTS = [
   {
     kategori: "kerja",
+    nama: "Tas bahu Jims Honey Deva Bag",
+    cocok: "mau satu tas kecil yang bisa ditenteng, di bahu, atau diselempang",
+    harga: "Rp209.000",
+    ig: "",
+    foto: "images/tas-deva.jpg",
+    shopee: "https://s.shopee.co.id/7fcdvfroiG",
+    tokopedia: "",
+  },
+  {
+    kategori: "kerja",
     nama: "Tas bahu LUNERA Grace Bag",
     cocok: "bosan tas hitam dan mau coba maroon",
     harga: "Rp235.000",
