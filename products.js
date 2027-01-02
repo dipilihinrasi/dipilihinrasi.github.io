@@ -21,6 +21,16 @@
 const PRODUCTS = [
   {
     kategori: "kerja",
+    nama: "Tas hobo JTG Noona Bag",
+    cocok: "sering pake baju hitam polos dan mau tas cokelat yang ukurannya besar",
+    harga: "Rp108.661",
+    ig: "",
+    foto: "images/tas-noona.jpg",
+    shopee: "https://s.shopee.co.id/50bt4NgIis",
+    tokopedia: "",
+  },
+  {
+    kategori: "kerja",
     nama: "Tas bahu Latmap Soft 001",
     cocok: "suka outfit serba hitam dan mau tas yang talinya bisa diatur",
     harga: "Rp156.999",
