@@ -21,6 +21,16 @@
 const PRODUCTS = [
   {
     kategori: "kerja",
+    nama: "Tas bahu Rainsmore denim look",
+    cocok: "sering pake outfit hitam atau krem dan mau tas kecil bergesper",
+    harga: "Rp124.000",
+    ig: "",
+    foto: "images/tas-rainsmore.jpg",
+    shopee: "https://s.shopee.co.id/2gDyTvW4hc",
+    tokopedia: "",
+  },
+  {
+    kategori: "kerja",
     nama: "Tas hobo JTG Noona Bag",
     cocok: "sering pake baju hitam polos dan mau tas cokelat yang ukurannya besar",
     harga: "Rp108.661",
