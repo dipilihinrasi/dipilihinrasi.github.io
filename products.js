@@ -21,6 +21,16 @@
 const PRODUCTS = [
   {
     kategori: "kerja",
+    nama: "Tas bahu LUNERA Grace Bag",
+    cocok: "bosan tas hitam dan mau coba maroon",
+    harga: "Rp235.000",
+    ig: "",
+    foto: "images/tas-grace.jpg",
+    shopee: "https://s.shopee.co.id/7fcdeGNJ2r",
+    tokopedia: "",
+  },
+  {
+    kategori: "kerja",
     nama: "Tas bahu MOSSDOOM Renee Bag",
     cocok: "sering pake baju hitam polos dan mau satu aksen warna",
     harga: "Mulai Rp152.300",
